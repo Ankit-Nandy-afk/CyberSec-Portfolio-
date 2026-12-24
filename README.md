@@ -42,7 +42,7 @@ Transitioning from Windows to Linux often comes with configuration friction. **b
 | Project | Description | Status |
 | :--- | :--- | :--- |
 | **[patch-view](https://github.com/brRige/pvw)** | A lightweight CLI tool written in Rust to inspect binary headers, security flags, and executable dependencies before runtime. | Active Development |
-| **kern** | Programming Lang Designed for Ez Cybersec | Active Development |
+| **[kern](https://github.com/brRige/kern)** | Programming Lang Designed for Ez Cybersec | Active Development |
 
 
 ---
